@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube - Your Personalized Home</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <img src="youtube-logo.svg" alt="YouTube Home">
+        </div>
+        <div class="search-container">
+            <input type="text" id="ai-search-bar" placeholder="Search for videos, channels, or topics..." aria-label="Search YouTube">
+            <button class="search-button" aria-label="Perform search">
+                </button>
+        </div>
+        <nav class="user-actions">
+            <button class="upload-button" aria-label="Upload video">
+                </button>
+            <button class="notifications-button" aria-label="Notifications">
+                <span class="notification-badge">3</span>
+            </button>
+            <div class="user-profile">
+                <img src="user-avatar.jpg" alt="User Profile" class="user-avatar">
+            </div>
+        </nav>
+    </header>
+
+    <aside class="sidebar">
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#" class="nav-item active">Home</a></li>
+                <li><a href="#" class="nav-item">Shorts</a></li>
+                <li><a href="#" class="nav-item">Subscriptions</a></li>
+                <li class="separator"></li>
+                <li class="personalized-shortcut"><a href="#">My Study Playlists</a></li>
+                <li class="personalized-shortcut"><a href="#">Recently Uploaded by (Creator X)</a></li>
+                <li class="separator"></li>
+                <li><a href="#" class="nav-item">Library</a></li>
+                <li><a href="#" class="nav-item">History</a></li>
+                </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <section class="hero-section">
+            <div class="hero-video-thumbnail" style="background-image: url('hero-video.jpg');">
+                <div class="hero-overlay">
+                    <h2 class="hero-title">AI Spotlight: The Future of Quantum Computing Explained</h2>
+                    <p class="hero-description">A deep dive into the latest advancements and implications for tomorrow's technology.</p>
+                    <div class="hero-actions">
+                        <button class="btn-play">Play Now</button>
+                        <button class="btn-secondary">Save for Later</button>
+                    </div>
+                    <span class="ai-recommendation-tag">Recommended: Based on your 'Science & Tech' interest</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="topic-bubbles-section">
+            <div class="topic-bubbles-container">
+                <button class="topic-bubble active" data-topic="all">For You</button>
+                <button class="topic-bubble" data-topic="ai">Artificial Intelligence</button>
+                <button class="topic-bubble" data-topic="gaming">Gaming</button>
+                <button class="topic-bubble" data-topic="cooking">Cooking</button>
+                <button class="topic-bubble" data-topic="music">Music</button>
+                <button class="topic-bubble" data-topic="news">News</button>
+                </div>
+        </section>
+
+        <section class="personalized-streams">
+            <h3>My Personalized Streams</h3>
+            <div class="stream-carousel">
+                <div class="stream-card">
+                    <h4>Chill Study Vibes</h4>
+                    <div class="video-grid">
+                        <div class="video-thumbnail">...</div>
+                        <div class="video-thumbnail">...</div>
+                        <div class="video-thumbnail">...</div>
+                    </div>
+                </div>
+                <div class="stream-card">
+                    <h4>Quick DIY Fixes (Based on your recent searches)</h4>
+                    <div class="video-grid">
+                        <div class="video-thumbnail">...</div>
+                        <div class="video-thumbnail">...</div>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section class="trending-section">
+            <h3>What's Happening Now (Filtered for You)</h3>
+            <div class="video-grid">
+                <div class="video-card">
+                    <img src="trending1.jpg" alt="Trending Video 1">
+                    <h4>Live: Major Tech Keynote</h4>
+                    <p class="channel-name">Tech Insights Live</p>
+                    <span class="ai-recommendation-tag">Trending in 'Technology'</span>
+                </div>
+                <div class="video-card">
+                    <img src="trending2.jpg" alt="Trending Video 2">
+                    <h4>New Music Release: Artist X</h4>
+                    <p class="channel-name">Music Hub</p>
+                    <span class="ai-recommendation-tag">Popular with users who like 'Genre Y'</span>
+                </div>
+                </div>
+        </section>
+
+        <section class="creator-spotlight-section">
+            <h3>Creator Spotlight (AI Discovery)</h3>
+            <div class="creator-carousel">
+                <div class="creator-card">
+                    <img src="creator1-avatar.jpg" alt="Creator 1 Avatar">
+                    <h4>Creator Name 1</h4>
+                    <p class="creator-niche">AI Explainers</p>
+                    <button class="btn-subscribe">Subscribe</button>
+                    <span class="ai-recommendation-tag">Similar to 'Veritasium'</span>
+                </div>
+                <div class="creator-card">
+                    <img src="creator2-avatar.jpg" alt="Creator 2 Avatar">
+                    <h4>Creator Name 2</h4>
+                    <p class="creator-niche">Indie Game Dev</p>
+                    <button class="btn-subscribe">Subscribe</button>
+                    <span class="ai-recommendation-tag">New & Rising</span>
+                </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <nav>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Press</a></li>
+                <li><a href="#">Copyright</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Creators</a></li>
+                <li><a href="#">Advertise</a></li>
+                <li><a href="#">Developers</a></li>
+            </ul>
+        </nav>
+        <div class="footer-meta">
+            <span>&copy; 2025 YouTube, LLC</span>
+            <select aria-label="Select Language">
+                <option value="en">English (US)</option>
+                <option value="hi">Hindi</option>
+            </select>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
